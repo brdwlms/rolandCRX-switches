@@ -320,4 +320,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(model "C:/Users/Brad/Downloads/KS-33 Low Profile 2.0  KS33-20230109（KS-33-Y31  3D图）.stp"
+		(offset
+			(xyz -60 0 -3.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 )

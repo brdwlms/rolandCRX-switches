@@ -1,0 +1,24 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.1*
+G04 #@! TF.CreationDate,2026-01-16T10:13:20-08:00*
+G04 #@! TF.ProjectId,CRX-switchboard,4352582d-7377-4697-9463-68626f617264,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.1) date 2026-01-16 10:13:20*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,5.250000*%
+%ADD11R,1.700000X1.700000*%
+G04 APERTURE END LIST*
+D10*
+X168000000Y-98000000D03*
+D11*
+X162000000Y-100500000D03*
+X162000000Y-95500000D03*
+X174000000Y-100500000D03*
+X174000000Y-95500000D03*
+M02*
